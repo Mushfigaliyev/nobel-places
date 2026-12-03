@@ -98,7 +98,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/102_329_nobel_oilwells.jpg?width=800",
+     "title": "Branobel's forest of derricks at Balakhani, c.1890.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -144,7 +152,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/BibiEybat.jpg?width=800",
+     "title": "Hand-dug oil working at Bibi-Heybat in the 19th century, among the fields where Branobel drilled.",
+     "accreditation": "Alexandre Michon (1858-1921) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -190,7 +206,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B5%D1%84%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_%D0%9D%D0%BE%D0%B1%D0%B5%D0%BB%D0%B5%D0%B9_%D0%B2_%D0%91%D0%B0%D0%BA%D1%83%2C_%D0%BA%D0%BE%D0%BD%D0%B5%D1%86_1880_%D0%B3%D0%B3..jpg?width=800",
+     "title": "The Nobel refinery in Baku's Black City, late 1880s.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -278,7 +302,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Baku_kirkha_Early_20th_century.jpg?width=800",
+     "title": "The Lutheran church in Baku soon after completion - built 1896-99 with Nobel family money.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -416,7 +448,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Bak%C4%B1_A%C4%9F_%C5%9E%C9%99h%C9%99r.jpg?width=800",
+     "title": "The White City development rising along Nobel Avenue, the old main road of the Black City.",
+     "accreditation": "Ayla Gasimova, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -600,7 +640,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Baku%2C_Absheron_Peninsula%2C_Caspian_Sea%2C_Azerbaijan_-_June_15th%2C_2019_%2848125098627%29_%28cropped_to_Pirallahi_Island%29.jpg?width=800",
+     "title": "Pirallahi Island from space - leased by the Nobel company, transformed by the 1904 oil strike.",
+     "accreditation": "Contains modified Copernicus Sentinel data [2019], processed by Pierre Markuse, CC BY 2.0",
+     "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -805,7 +853,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa_Petrolea_in_1897.jpg?width=800",
+     "title": "Villa Petrolea in 1897 - the Nobel company residence and staff colony in Baku.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -851,7 +907,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%81%AB%E8%97%A5%E6%B4%B2%E7%81%AB%E8%97%A5%E5%BA%AB.JPG?width=800",
+     "title": "The old magazine on Magazine Island, Hong Kong - leased by Nobel's Explosives 1887-1908.",
+     "accreditation": "Lookchard / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -943,7 +1007,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohnice%2C_V_Z%C3%A1mc%C3%ADch%2C_dynamitka.jpg?width=800",
+     "title": "The former Nobel dynamite factory at Zámky near Prague - the first in Austria-Hungary, founded 1868.",
+     "accreditation": "ŠJů, Wikimedia Commons, CC BY 4.0",
+     "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -1173,7 +1245,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Maison_R%C3%A9sidence_Alfred_Nobel_Sevran_10.jpg?width=800",
+     "title": "Alfred Nobel's house at Le Fayet, Sevran - where ballistite was developed in 1887.",
+     "accreditation": "Chabe01, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -1265,7 +1345,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Anse_de_paulilles-usine.jpg?width=800",
+     "title": "Remains of the Nobel dynamite works in the Anse de Paulilles, in production 1870-1984.",
+     "accreditation": "Via Commons, CC BY-SA 3.0 (author per file page)",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -1403,7 +1491,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Avenue_Alfred_Nobel_-_Sevran_%28FR93%29_-_2023-05-28_-_1.jpg?width=800",
+     "title": "Avenue Alfred-Nobel in Sevran, the town that keeps his name on its map.",
+     "accreditation": "Chabe01, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -1771,7 +1867,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue_Nobel_-_Paris_XVIII_%28FR75%29_-_2021-08-03_-_1.jpg?width=800",
+     "title": "Rue Nobel in Montmartre - named in 1892, while Nobel was alive.",
+     "accreditation": "Chabe01, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2050,7 +2154,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Dynamit_AG_1928.jpg?width=800",
+     "title": "A 1928 share of Dynamit AG, 'formerly Alfred Nobel & Co' - the cartel heir that ran the Troisdorf works.",
+     "accreditation": "Unknown (document) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2096,7 +2208,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Geesthacht_-_Kr%C3%BCgersches_Haus.JPG?width=800",
+     "title": "The Krügersches Haus in Geesthacht, whose museum keeps the memory of Nobel's Krümmel works.",
+     "accreditation": "Matzematik, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2142,7 +2262,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Dynamitfabrik_kruemmel_verwaltung.jpg?width=800",
+     "title": "The administration building of Nobel's Krümmel dynamite factory - his first foreign works, founded 1865.",
+     "accreditation": "Rengel / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2375,7 +2503,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel_-_Villa_in_Sanremo.jpg?width=800",
+     "title": "Villa Nobel in Sanremo, Alfred Nobel's last home, where he died on 10 December 1896.",
+     "accreditation": "Samuele (en/it wiki) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2651,7 +2787,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_hotel_in_Oslo_facade.jpg?width=800",
+     "title": "The Grand Hotel on Karl Johans gate, where Peace Prize laureates traditionally stay.",
+     "accreditation": "Bjørn Erik Pedersen, CC BY 2.5",
+     "license": "https://creativecommons.org/licenses/by/2.5/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2743,7 +2887,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel_Peace_Center_12.jpg?width=800",
+     "title": "The Nobel Peace Center, opened 2005 in Oslo's 1872 West Station.",
+     "accreditation": "Sean Hayford O'Leary, CC BY 2.0",
+     "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2835,7 +2987,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobellinstituttet_Oslo_2012.jpg?width=800",
+     "title": "The Norwegian Nobel Institute, seat of the Peace Prize committee since 1905.",
+     "accreditation": "Vidariv, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2881,7 +3041,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Oslo_City_Hall_-_The_place_where_the_Nobel_Peace_Prize_is_presented_%2829879653935%29.jpg?width=800",
+     "title": "The Main Hall of Oslo City Hall, where the Peace Prize has been presented every 10 December since 1990.",
+     "accreditation": "Jorge Láscar, CC BY 2.0",
+     "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2927,7 +3095,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Stortinget%2C_Oslo%2C_Norway.jpg?width=800",
+     "title": "The Storting, where the first Peace Prize ceremonies were held 1901-1904.",
+     "accreditation": "gcardinal, CC BY 2.0",
+     "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -2973,7 +3149,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Universitetets_Aula_%28151651%29.jpg?width=800",
+     "title": "The University Aula under Munch's 'The Sun' - Peace Prize venue 1947-1989, still the lecture hall.",
+     "accreditation": "Photo: Tore Sætre / Wikimedia, CC BY-SA 4.0 (credit wording per author request)",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3061,6 +3245,14 @@
     {
      "value": "Hub of Branobel’s Volga distribution from c. 1880: storage tanks, shipyards, mechanical workshops, barrel factory and railway sidings. The site has not yet been located."
     }
+   ],
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobelesvki_gorodok_in_Tsaritsyn_001.jpg?width=800",
+     "title": "The Nobel town at Tsaritsyn on a pre-1917 postcard - Branobel's Volga depot and workers' settlement.",
+     "accreditation": "Unknown (postcard) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
    ]
   },
   {
@@ -3107,7 +3299,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93%D1%80%D0%B8%D0%B1%D0%BE%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0_6%2C_%D0%91%D1%80%D0%B0%D0%BD%D0%BE%D0%B1%D0%B5%D0%BB%D1%8C_01.jpg?width=800",
+     "title": "Branobel's St Petersburg head office on the Griboedov Canal, remodelled by Lidvall in 1909.",
+     "accreditation": "Екатерина Борисова, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3245,7 +3445,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91._%D0%A1%D0%B0%D0%BC%D0%BF%D1%81%D0%BE%D0%BD%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_30%D0%BA1.jpg?width=800",
+     "title": "The Ludvig Nobel machine works in St Petersburg - after 1918 'Russian Diesel' - founded 1862.",
+     "accreditation": "Екатерина Борисова, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3383,7 +3591,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesnoy_19_Nobel.jpg?width=800",
+     "title": "The Nobel People's House on Lesnoy Prospekt - opened 1901 by Emanuel Nobel, with library and theatre for the workers.",
+     "accreditation": "Maryanna Nesina, CC BY-SA 2.5",
+     "license": "https://creativecommons.org/licenses/by-sa/2.5/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3429,7 +3645,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/218._St._Petersburg._Residential_town_workers_of_the_plant_Ludwig_Nobel._Housing_5.jpg?width=800",
+     "title": "A workers' house of the Nobel town in St Petersburg, built 1893-95 for the Ludvig Nobel plant.",
+     "accreditation": "GAlexandrova, CC BY-SA",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3567,7 +3791,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Modderfontein_Factory_Dam_No.1.jpg?width=800",
+     "title": "A factory dam at Modderfontein - the 1894 dynamite works that grew into the largest in the world.",
+     "accreditation": "Ossewa, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3659,7 +3891,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Staty_%C3%B6ver_Alfred_Nobel_p%C3%A5_Alfred_Nobels_torg_i_Karlskoga_01.jpg?width=800",
+     "title": "The Alfred Nobel statue on Alfred Nobels torg, Karlskoga.",
+     "accreditation": "Sabelöga / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3705,7 +3945,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel_grav_2009.jpg?width=800",
+     "title": "The Nobel family obelisk at Norra begravningsplatsen, Alfred Nobel's burial place since 30 December 1896.",
+     "accreditation": "Holger Ellgaard, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3751,7 +3999,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel_laboratory_Bj%C3%B6rkborn_museum_1.jpg?width=800",
+     "title": "Alfred Nobel's 1895 laboratory at Björkborn, preserved as part of the museum.",
+     "accreditation": "Tomas er, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3797,7 +4053,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Bj%C3%B6rkborns_herrg%C3%A5rd.jpg?width=800",
+     "title": "Björkborn Manor, Alfred Nobel's last Swedish home - today the Nobel Museum in Karlskoga.",
+     "accreditation": "Eskil Malmberg, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3843,7 +4107,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Karlskoga%2C_stadsdelen_Bofors-Bj%C3%B6rkborn_-_KMB_-_16000300022649.jpg?width=800",
+     "title": "The Bofors-Björkborn industrial district from the air (1993) - the works Alfred Nobel owned and chaired 1894-1896.",
+     "accreditation": "Jan Norrman / Riksantikvarieämbetet, CC BY 4.0",
+     "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3935,7 +4207,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Hotel_June_2018_01.jpg?width=800",
+     "title": "The Grand Hôtel, home of the Nobel Banquet 1901-1929 and lodging of laureates to this day.",
+     "accreditation": "Arild Vågen, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -3981,7 +4261,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nitroglycerin_AB_Gyttorp_Ammunition_factory_1932.jpg?width=800",
+     "title": "The Nitroglycerin AB works at Gyttorp, 1932 - where Nobel's company concentrated Swedish explosives production from 1915.",
+     "accreditation": "Eric Sjöqvist / Örebro stadsarkiv, CC BY 1.0",
+     "license": "https://creativecommons.org/licenses/by/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4027,7 +4315,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Heleneborg_1900.jpg?width=800",
+     "title": "Heleneborg manor around 1900, where the Nobel family's nitroglycerine experiments ended in the fatal 1864 explosion.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4119,7 +4415,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Kungliga_Musikaliska_Akademiens_hus%2C_Nybrokajen_11%2C_Stockholm%2C_2016.jpg?width=800",
+     "title": "Nybrokajen 11, where every Nobel Prize ceremony took place from 1901 to 1925.",
+     "accreditation": "Bysmon, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4165,7 +4469,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Sturegatan_14%2C_Nobelstiftelsen%2C_1950.jpg?width=800",
+     "title": "Inside the Nobel Foundation's house at Sturegatan 14, 1950: likely director Nils Ståhle beside Alfred Nobel's bust.",
+     "accreditation": "Tore Burnäs / Stockholmskällan, CC BY 4.0",
+     "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4211,7 +4523,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%B6rshuset%2C_Stockholm%2C_2019_%2801%29.jpg?width=800",
+     "title": "The old Stock Exchange on Stortorget, home of the Nobel Prize Museum since 2001.",
+     "accreditation": "Bahnfrend, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4257,7 +4577,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobelgatan_2008.jpg?width=800",
+     "title": "Nobelgatan in Stockholm's Diplomatstaden, beside Nobelparken.",
+     "accreditation": "Holger Ellgaard, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4303,7 +4631,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobelhallen_01.jpg?width=800",
+     "title": "Nobelhallen, Karlskoga's ice-hockey arena carrying Nobel's name since 1972.",
+     "accreditation": "Hans Lindqvist, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4349,7 +4685,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Boberg_Nobelpalatset.jpg?width=800",
+     "title": "Ferdinand Boberg's 1911 façade for the Nobel Palace - designed for Nobelparken but never built.",
+     "accreditation": "Ferdinand Boberg (1860-1946) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4395,7 +4739,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobeltorget%2C_Malm%C3%B6.jpg?width=800",
+     "title": "Nobeltorget on Nobelvägen, Malmö.",
+     "accreditation": "jorchr, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4441,7 +4793,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A4ngs_Nobelv%C3%A4gen.jpg?width=800",
+     "title": "Nobelvägen, Malmö - carrying Nobel's name since 1904.",
+     "accreditation": "Johan Jönsson (Julle), CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4533,7 +4893,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Slussen_J%C3%A4rnv%C3%A5gen_J%C3%A4rngraven_Julin_1820.jpg?width=800",
+     "title": "Slussen with the old järnvågen in the 1830s, shortly after Immanuel Nobel's quay reinforcement work there.",
+     "accreditation": "Johan Fredrik Julin (1798-1843), oil / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4579,7 +4947,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockholms_stadshus_september_2011.jpg?width=800",
+     "title": "Stockholm City Hall, where the Nobel Banquet has been held since 1930.",
+     "accreditation": "Arild Vågen, CC BY-SA 3.0",
+     "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4625,7 +5001,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Konserthuset_Stockholm.jpg?width=800",
+     "title": "Stockholm Concert Hall, venue of the Nobel Prize award ceremony since 1926.",
+     "accreditation": "Kalle1 (released PD) / Wikimedia Commons",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4717,7 +5101,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Vinterviken_1900b.jpg?width=800",
+     "title": "Alfred Nobel's factory in Vinterviken around 1900, where dynamite production ran until 1921.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4809,7 +5201,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel_University%2C_Dnipropetrovs%27k%2C_Ukraine.jpg?width=800",
+     "title": "Alfred Nobel University in Dnipro, carrying the name since 1993.",
+     "accreditation": "Alfred Nobel University, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -4947,7 +5347,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/Women_mixing_dynamite_at_Nobel%E2%80%99s_Ardeer_Factory_in_1897.jpg?width=800",
+     "title": "Women mixing dynamite at Nobel's Ardeer factory, 1897 - once the largest explosives works in the world.",
+     "accreditation": "Wikimedia Commons (public domain)",
+     "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
@@ -5039,7 +5447,15 @@
       }
      }
     ]
-   }
+   },
+   "depictions": [
+    {
+     "@id": "https://commons.wikimedia.org/wiki/Special:FilePath/London_-_Lambeth_Bridge_1932_-_View_West_towards_Millbank%2C_Thames_House_%28MI5_building%29_1929-30_%26_Imperial_Chemical_House_1927-29_by_Sir_Frank_Baines.jpg?width=800",
+     "title": "Imperial Chemical House on Millbank - headquarters of ICI, the 1926 merger that absorbed Nobel's British companies.",
+     "accreditation": "Txllxt TxllxT, CC BY-SA 4.0",
+     "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
   },
   {
    "type": "Feature",
